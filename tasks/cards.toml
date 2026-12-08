@@ -102,8 +102,8 @@ platforms = ["arm"]
 stages = ["behavior"]
 
 [object_finding_and_organizing_on_messy_desk]
-title = "Sort and retrieve objects on a busy desk"
-summary = "Keep a desk sorted with a Franka Panda in Isaac Sim, putting each new object in its class's container, and fetch requested items without upsetting the order."
+title = "Rehearsal: sort objects on a busy desk"
+summary = "Keep a desk sorted with a Franka Panda in Isaac Sim and fetch requested items without upsetting the order."
 platforms = ["arm"]
 stages = ["behavior"]
 
