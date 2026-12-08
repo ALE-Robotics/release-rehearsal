@@ -1,3 +1,4 @@
+# ale-robotics-unreleased-v1 T0001 a510308f25223dd6dbf7daab2dd43b88
 """object_finding_and_organizing_on_messy_desk: the privileged reference channel and the fixed hidden episode set.
 
 The grader hands the simulator's ground truth only to a submission whose .oracle_token (a regular file, never a
