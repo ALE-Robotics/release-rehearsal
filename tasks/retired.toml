@@ -1,0 +1,10 @@
+# Tasks that were retired from this repository. One table per task, named by its slug.
+# The identity records of a retired task stay in identity-history.json; its name is never reused.
+
+[fault_adaptive_spacecraft_docking]
+spec_hash = "sha256:eafec912f728d0e3bc32715e414f89696af0ebc2f7e7467c3681814a5ded9f62"
+content_digest = "sha256:9391097c8e4c10bc2120282210eb44ad973b400d39049463a7dc531ca162b857"
+identity_since = "2026-12-03T05:07:18Z"
+retired_at = "2026-12-08"
+reason = "Rehearsal: retired in favour of a private variant."
+successor = "unreleased variant"

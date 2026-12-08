@@ -341,12 +341,6 @@ summary = "Program a Franka Panda to finish the three struts of a small tensegri
 platforms = ["soft"]
 stages = ["assembly"]
 
-[fault_adaptive_spacecraft_docking]
-title = "Dock a spacecraft with faulty thrusters"
-summary = "Dock a planar spacecraft whose six thrusters are wired in an unknown order and degrade in flight, identifying them as it goes."
-platforms = ["space"]
-stages = ["control"]
-
 [freeflyer_cad_design_from_photos]
 title = "Model a cabin free-flyer in CAD"
 summary = "Rebuild the lost CAD of a cube-shaped cabin free-flyer with a stowed perching arm in FreeCAD from photos of its teardown, as 12 tagged parts and a hinged assembly."
