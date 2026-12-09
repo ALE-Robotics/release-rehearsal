@@ -11,12 +11,6 @@
 #
 # scripts/task_cards.py checks every card (CI); docs/task-cards.md has the rules.
 
-[arm_hidden_mechanism_box]
-title = "Walk-through: open boxes with hidden locks"
-summary = "A Franka Panda opens four wooden puzzle boxes whose lids are held by hidden interlocks, learning each mechanism in a limited number of lab trials."
-platforms = ["arm"]
-stages = ["behavior"]
-
 [bimanual_cad_design_from_photos]
 title = "Model a dual-arm unit in CAD"
 summary = "Rebuild the lost CAD of a student-modified dual-arm unit, a column carrying two seven-joint arms, in FreeCAD from a photo set."
