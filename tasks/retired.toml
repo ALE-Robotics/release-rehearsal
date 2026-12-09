@@ -8,3 +8,10 @@ identity_since = "2026-12-03T05:07:18Z"
 retired_at = "2026-12-08"
 reason = "Rehearsal: retired in favour of a private variant."
 successor = "unreleased variant"
+
+[arm_hidden_mechanism_box]
+spec_hash = "sha256:9cd6b3dc6c90214f339ee9a9201cfd658fc3aa6e107f5be308f58284471a1f05"
+content_digest = "sha256:04f1534a459bbbd1742501da906d66bf8162c6b4b72a7d8e223cad7cabe92cd4"
+identity_since = "2026-12-03T05:07:18Z"
+retired_at = "2026-12-09"
+reason = "Walk-through: retired on the throwaway copy."
