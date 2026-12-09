@@ -12,8 +12,8 @@
 # scripts/task_cards.py checks every card (CI); docs/task-cards.md has the rules.
 
 [arm_hidden_mechanism_box]
-title = "Open puzzle boxes with hidden interlocks"
-summary = "A Franka Panda must open four wooden puzzle boxes whose lids are held by hidden interlocks, learning each mechanism through a limited number of lab trials."
+title = "Walk-through: open boxes with hidden locks"
+summary = "A Franka Panda opens four wooden puzzle boxes whose lids are held by hidden interlocks, learning each mechanism in a limited number of lab trials."
 platforms = ["arm"]
 stages = ["behavior"]
 
