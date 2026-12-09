@@ -1,10 +1,3 @@
 # Cards of tasks of the benchmark that are not released. One table per task, named by the task's
 # number. A card says that the task exists and what it is about. The task itself is not in this
 # repository until it is released; the pull request that releases it removes its table here.
-
-[T0003]
-title = "Open boxes held shut by unseen locks"
-summary = "A robot arm has to open wooden boxes whose lids are held by locks it cannot see, with a limited number of tries on each."
-platforms = ["arm"]
-stages = ["behavior"]
-credits = ["M4D-SC1ENTIST"]
